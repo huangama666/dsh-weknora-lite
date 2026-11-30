@@ -1,0 +1,41 @@
+{
+  "name": "dsh-weknora-lite-local",
+  "version": "0.2.2",
+  "description": "WeKnora Lite setup and local knowledge tools for DeepSeek Harness",
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@wxg-prc-cpg/dsh-weknora": "0.1.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "files": [
+    "README.md",
+    "client.js",
+    "cordis.patch.yml",
+    "index.mjs",
+    "install-native.sh",
+    "lite-setup.patch",
+    "locale/en.json",
+    "locale/zh.json",
+    "registry.mjs",
+    "runtime.mjs",
+    "setup.mjs",
+    "workbench.mjs"
+  ]
+}

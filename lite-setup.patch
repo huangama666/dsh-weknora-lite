@@ -1,0 +1,11 @@
+diff --git a/cmd/server/main.go b/cmd/server/main.go
+--- a/cmd/server/main.go
++++ b/cmd/server/main.go
+@@ -53,4 +53,7 @@ func main() {
+ 	// re-apply file-based LOG_LEVEL / LOG_PATH (mirrors cmd/desktop).
+ 	logger.ConfigureFromEnv()
++	if handler.Edition == "lite" {
++		handler.SetLiteSetupToken(os.Getenv("WEKNORA_DSH_SETUP_TOKEN"))
++	}
+ 	// Set Gin mode
+ 	if os.Getenv("GIN_MODE") == "release" {

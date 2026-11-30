@@ -1,0 +1,5 @@
+- insert:
+    - id: weknora-lite-local
+      name: dsh-weknora-lite-local
+      config:
+        apiKey: !!js process.env.WEKNORA_API_KEY
