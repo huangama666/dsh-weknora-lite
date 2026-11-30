@@ -23,3 +23,7 @@ dsh web
 WeKnora 监听本机 `127.0.0.1:8391`。SQLite 和导入文件写入 `~/.local/share/weknora-lite`，初始化日志写入 `~/.local/share/weknora-lite-setup.log`。
 
 [install-native.sh](install-native.sh) 负责本机安装，[runtime.mjs](runtime.mjs) 负责发现和连接运行环境。
+
+## 署名
+
+黄啊码负责此 Harness 插件的打包与维护，微信号为 `ama-huangama`。
